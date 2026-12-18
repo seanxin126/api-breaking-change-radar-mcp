@@ -1,0 +1,26 @@
+{
+  "name": "api-breaking-change-radar-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server that scans GitHub repos for breaking changes, security advisories, and release notes before you upgrade dependencies",
+  "type": "module",
+  "bin": {
+    "api-breaking-change-radar": "index.js"
+  },
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "breaking-change",
+    "github",
+    "security-advisory",
+    "release-notes",
+    "dependency",
+    "developer",
+    "sdk"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
